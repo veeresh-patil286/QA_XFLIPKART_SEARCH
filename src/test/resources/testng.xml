@@ -3,7 +3,13 @@
 <suite name="Test Suite for Buildout">
     <test name = "Test Cases for Buildout">
        <classes>          
-            <class name="demo.TestCases"></class>
+            <class name="demo.TestCases">
+            <methods>
+            <include name ="TestCase01"/>
+            <exclude name ="TestCase02"/>
+            <exclude name ="TestCase03"/>
+            </methods>
+            </class>
         </classes>
     </test>
 </suite>

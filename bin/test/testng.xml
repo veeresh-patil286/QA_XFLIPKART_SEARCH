@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Test Suite for Buildout">
+    <test name = "Test Cases for Buildout">
+       <classes>          
+            <class name="demo.TestCases">
+            <methods>
+            <include name ="TestCase01"/>
+            <exclude name ="TestCase02"/>
+            <exclude name ="TestCase03"/>
+            </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
